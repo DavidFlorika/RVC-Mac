@@ -1,0 +1,10 @@
+# Native macOS arm64, CPython 3.13
+-c constraints.txt
+torch==2.10.0
+transformers==4.57.6
+numpy==2.2.6
+soxr==1.0.0
+faiss-cpu==1.13.2
+soundfile==0.13.1
+sounddevice==0.5.5
+PySide6-Essentials==6.9.3
